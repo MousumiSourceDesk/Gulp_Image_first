@@ -121,6 +121,7 @@ $(document).ready(function(){
 
 //timer
 // Set the date we're counting down to
+var countDownDate = new Date("nov 24, 2026 15:14:00").getTime();
 var timerSale=document.querySelector('.timerSale');
  
 
