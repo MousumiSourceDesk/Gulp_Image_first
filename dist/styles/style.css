@@ -1,0 +1,36 @@
+
+.top-25 { top: 25%; }
+.top-75 { top: 75%; }
+
+.first-slider { margin-top: 36px; }
+.first-slider .slick-dots { bottom: 13px; }
+.first-slider .slick-dots li { margin: 0px; }
+/* Increase dot size */
+.first-slider .slick-dots li button:before { font-size: 8px; /* default is 12px */
+  color: #333; /* change dot color */
+  padding: 0px; }
+/* Make active dot bigger and highlighted */
+.first-slider .slick-dots li.slick-active button:before { font-size: 8px; /* active dot slightly larger */
+  color: #000000; /* active dot color (green here) */ }
+.second-slider { position: relative; }
+.second-slider .wrapper { width:100%; padding-top: 20px; text-align:center; }
+.second-slider .card { height: 218px; box-shadow: none !important; }
+.second-slider h1 { text-align: left; font-size: 30px; font-weight: bold; }
+.second-slider .slick-slide { margin:10px; }
+.second-slider .second-slider-product { padding: 2rem; }
+.second-slider-product img { margin-left: auto; margin-right: auto; margin-bottom: 15px }
+.second-slider-product p { font-size: 15px; text-align: center; }
+.second-slider .card:hover { border: 1px solid #43e74b; }
+.second-slider ul { display: none; }
+.second-slider-carousel .slick-prev::before { position: absolute; display: block; font-weight: 0px; font-size: xx-large; color: rgb(128, 122, 122); right: -1283px; bottom: 127px; }
+.second-slider .slick-next::before { position: absolute; display: block; font-weight: 0px; font-size: xx-large; color: rgb(128, 122, 122); right: 25px; bottom: 127px; }
+/*grocery-item*/
+.grocery-item h2 { font-size: 28px; font-weight: bold; }
+.grocery-item img { height: 216px; }
+.product-list:hover .d-none { display: block !important; }
+
+  .sale-first-div { background-image: url('../images/banner-deal.webp');
+            padding-bottom: 19%; /* For a 16:9 aspect ratio (height / width * 100) */
+            background-repeat: no-repeat; background-position: center center; background-size: cover; /* Or contain */; }
+
+

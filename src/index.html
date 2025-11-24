@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart Navbar</title>
+
+
+
+    <link rel="stylesheet" href="./styles/slick.css">
+    <link rel="stylesheet" href="./styles/slick-theme.css">
+    <link rel="stylesheet" href="./styles/bulma.min.css">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="" stylesheet href="./styles/responsive.css" />
+
+</head>
+
+<body>
+    @@include('header.html')
+    <main>
+        <section class="first-slider container">
+                    <div class="first-slideshow">
+                        <div class="slide">
+                            <img class="position-relative" src="./images/slide-1.webp" alt="">
+                            <div class="slide-item container position-absolute top-25 px-lg-5">
+                                <span class="badge bg-warning text-dark">Free Shipping - orders over $100</span>
+                                <h2 class="display-5 fw-bold text-dark">SuperMarket For <br /> Fresh Grocery</h2>
+                                <p class="mt-3">Free Shipping to First-Time Customers Only, After <br /> promotions and
+                                    discounts are applied.</p>
+                                <button class="btn btn-dark mt-3">Shop Now<i
+                                        class="bi bi-arrow-right mx-2"></i></button>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <img class="position-relative" src="./images/slide-2.webp" alt="" />
+                            <div class="slide-item container position-absolute top-25 px-lg-5">
+                                <span class="badge bg-warning text-dark">Free Shipping - orders over $100</span>
+                                <h2 class="display-5 fw-bold mt-3">Free Shipping on <br /> orders over<span
+                                        class="text-success"> $100</span></h2>
+                                <p class="mt-3">Free Shipping to First-Time Customers Only, After <br /> promotions and
+                                    discounts are applied.</p>
+                                <button class="btn btn-dark mt-3">Shop Now<i
+                                        class="bi bi-arrow-right mx-2"></i></button>
+                            </div>
+                        </div>
+                    </div>
+        </section>
+        <section class="second-slider container">
+            <!-- https://codepen.io/vilcu/pen/ZQwdGQ -->
+            <div class="wrapper">
+                <h1>Featured Categories</h1>
+                <div class="second-slider-carousel">
+                    <div class="card">
+                        <div class="second-slider-product">
+                            <img src="./images/product-category.webp">
+                            <p>Snack & Munchies</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="second-slider-product">
+                            <img src="./images/product-category.webp">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="second-slider-product">
+                            <img src="./images/product-category.webp">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="second-slider-product">
+                            <img src="./images/product-category.webp">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="second-slider-product">
+                            <img src="./images/product-category.webp">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="second-slider-product">
+                            <img src="./images/product-category.webp">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="second-slider-product">
+                            <img src="./images/product-category.webp">
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="second-slider-product">
+                            <img src="./images/product-category.webp">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container grocery-item mt-5">
+                <div class="row">
+                    <div class="mb-3 mb-lg-0 col-md-6 col-12">
+                        <div class="card">
+                            <img src="./images/grocery-banner.webp" class="card-img-top position-relative" alt="...">
+                            <div class="card-body position-absolute pt-5">
+                                <h2 class="card-title">Fruits & Vegetables</h2>
+                                <p class="card-text">Get Upto 30% Off</p>
+                                <a href="./kk.jhp" class="btn btn-dark mt-4">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mb-3 mb-lg-0 col-md-6 col-12">
+                        <div class="card">
+                            <img src="./images/grocery-banner-2.webp" class="card-img-top position-relative"
+                                alt="..." />
+                            <div class="card-body position-absolute pt-5">
+                                <h2 class="card-title">Freshly Baked Buns</h2>
+                                <p class="card-text">Get Upto 25% Off</p>
+                                <a href="#" class="btn btn-dark mt-4">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container mt-5">
+                <h1>Popular Products</h1>
+                <div class="g-4 row row-cols-lg-5 row-cols-md-3 row-cols-2">
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold" id="OfferPrice1">100$
+                                        <span class="text-decoration-line-through text-secondary"
+                                            id="OriginalPrice1">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold">100$
+                                        <span class="text-decoration-line-through text-secondary">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold">150$
+                                        <span class="text-decoration-line-through text-secondary">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold">150$
+                                        <span class="text-decoration-line-through text-secondary">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold">150$
+                                        <span class="text-decoration-line-through text-secondary">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold">150$
+                                        <span class="text-decoration-line-through text-secondary">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold">150$
+                                        <span class="text-decoration-line-through text-secondary">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold">150$
+                                        <span class="text-decoration-line-through text-secondary">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold">150$
+                                        <span class="text-decoration-line-through text-secondary">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <div class="card-body p-2">
+                                <div class="d-flex flex-column gap-1 w-25">
+                                    <span class="badge text-bg-danger text-center">sale</span>
+                                    <span class="badge text-bg-success text-center DiscountValue"></span>
+                                </div>
+                                <div class="items-list position-relative text-center">
+                                    <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                        <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                            <span class="badge text-dark bg-light shadow-lg">
+                                                <i class="bi bi-heart fs-6"></i>
+                                            </span>
+                                            <span class="badge text-dark bg-light shadow-lg"><i
+                                                    class="bi bi-eye fs-6"></i></span>
+                                        </div>
+                                    </a>
+                                </div>
+                                <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                        Drinks</small></a>
+                                <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div class="starRating"></div>
+                                    <span class="text-dark ratingValue"></span>
+                                </div>
+                                <div class="d-flex justify-content-between mt-2">
+
+                                    <h5 class="fw-bold">150$
+                                        <span class="text-decoration-line-through text-secondary">200$</span>
+                                    </h5>
+                                    <button type="button" class="btn btn-success lh-1 w-sm-75" id="AddCart">
+                                        +Add</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container">
+                <h2 class="my-5">Daily Best Sells</h2>
+                <div class="sale-part d-lg-flex">
+                    <div class="card sale-first-div w-25">
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of
+                                the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                    <div class="card ms-3 w-25">
+                        <div class="card-body">
+                            <span class="badge text-bg-warning text-center" id="DiscountValue"></span>
+                            <div class="product-list position-relative text-center">
+                                <a href="#"><img class="img-fluid" src="./images/product-img.webp" />
+                                    <div class="d-flex position-absolute top-75 start-50 translate-middle d-none">
+                                        <span class="badge text-dark bg-light shadow-lg"><i
+                                                class="bi bi-eye fs-5"></i></span>
+                                        <span class="badge text-dark bg-light shadow-lg">
+                                            <i class="bi bi-heart fs-5"></i>
+                                        </span>
+                                        <span class="badge text-dark bg-light shadow-lg"><i
+                                                class="bi bi-eye fs-5"></i></span>
+                                    </div>
+                                </a>
+                            </div>
+                            <a class="text-decoration-none text-secondary" href="#"><small>Tea, Coffee &
+                                    Drinks</small></a>
+                            <h5 class="card-title fw-bold">Roast Ground Coffee</h5>
+                            <div class="d-flex justify-content-between card-text">
+                                <h5 class="fw-bold" id="OfferPrices1">100$
+                                    <span class="text-decoration-line-through text-secondary"
+                                        id="OriginalPrices1">200$</span>
+                                </h5>
+                                <div class="d-flex align-items-center text-warning">
+                                    <div id="starRating1"></div>
+                                    <span class="text-dark" id="ratingValue1"></span>
+                                </div>
+                            </div>
+                            <button type="button" class="btn btn-success w-100" id="AddCart"><i
+                                    class="bi bi-plus"></i>Add to Cart</button>
+
+                            <div class="d-flex gap-3 mt-3 timerSale">
+                                <span class="w-25 border border-secondary text-center rounded"><span
+                                        id="days"></span><br /><span class="text-secondary">Days</span></span>
+                                <span class="w-25 border border-secondary text-center rounded"><span
+                                        id="hours"></span><br /><span class="text-secondary">Hours</span></span>
+                                <span class="w-25 border border-secondary text-center rounded"><span
+                                        id="minutes"></span><br /><span class="text-secondary">Mins</span></span>
+                                <span class="w-25 border border-secondary text-center rounded"><span
+                                        id="seconds"></span><br /><span class="text-secondary">Secs</span></span>
+                            </div>
+                            <center><span class="badge text-bg-danger text-center" id="expired"></span></center>
+
+                        </div>
+                    </div>
+                    <div class="card ms-3 w-25">
+                        <div class="card-body">
+
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of
+                                the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                    <div class="card ms-3 w-25">
+                        <div class="card-body">
+                            <h5 class="card-title">Card title</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
+                                of
+                                the card’s content.</p>
+                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <script src="./scripts/jquery.min.js"></script>
+    <script src="./scripts/slick.js"></script>
+    <script src="./scripts/script.js"></script>
+</body>
+
+</html>

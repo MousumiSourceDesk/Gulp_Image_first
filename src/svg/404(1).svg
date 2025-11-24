@@ -1,0 +1,155 @@
+<svg width="440" height="420" viewBox="0 0 440 420"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink">
+  <title>Cute Cat 404 with Visible Colors</title>
+
+  <defs>
+    <clipPath id="circleClip">
+      <circle cx="220" cy="210" r="100"/>
+    </clipPath>
+    <!-- Path for yellow ball -->
+    <path id="passPath" d="M195 238 Q220 220 245 238" fill="none"/>
+  </defs>
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --panel:#2e3444;
+      --teal:#2ec4b6;
+      --cat:#9ea7b8;       /* light gray body */
+      --cat-paw:#bfc7d6;   /* lighter paws */
+      --ear-inner:#ffb3c6; /* pink inner ears */
+      --cheek:#ff8fa3;
+      --nose:#ff7a92;
+      --yarn-blue:#4da3ff;
+      --yarn-red:#ef476f;
+      --yarn-yellow:#f6c343;
+      --thread:#5bd1d7;
+    }
+
+    .bg{fill:var(--bg)}
+    .panel{fill:var(--panel)}
+    .num{
+      font: 900 180px/1 "Arial","Helvetica",sans-serif;
+      fill:var(--teal);
+      dominant-baseline:middle;
+      text-anchor:middle;
+    }
+
+    .spin{ animation:spin 6s linear infinite; transform-box:fill-box; transform-origin:50% 50%; }
+    .spin.fast{ animation-duration:4s; }
+    #scene{ animation:float 6s ease-in-out infinite; transform-origin:220px 210px; }
+
+    .pupil{ fill:#000; }
+    .blink circle:last-child{ animation:blink 3.5s infinite; }
+
+    #leftPaw { transform-origin:195px 238px; animation:leftHand 3s infinite ease-in-out; }
+    #rightPaw{ transform-origin:245px 238px; animation:rightHand 3s infinite ease-in-out; }
+
+    @keyframes spin{ to{ transform:rotate(360deg); } }
+    @keyframes float{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-4px); } }
+    @keyframes blink{ 0%,88%,100%{ transform:scaleY(1); } 90%,96%{ transform:scaleY(0.1); } }
+    @keyframes leftHand{ 0%,100%{ transform:rotate(-6deg); } 50%{ transform:rotate(4deg); } }
+    @keyframes rightHand{ 0%,100%{ transform:rotate(6deg); } 50%{ transform:rotate(-4deg); } }
+
+    @media (prefers-reduced-motion:reduce){
+      .spin, #scene, .blink circle:last-child, #yellowBall animateMotion,
+      #leftPaw, #rightPaw { animation:none; }
+    }
+  </style>
+
+  <!-- Background -->
+  <rect class="bg" width="100%" height="100%"/>
+
+  <!-- Numbers -->
+  <text class="num" x="90"  y="300">4</text>
+  <text class="num" x="350" y="300">4</text>
+
+  <!-- Center circle -->
+  <circle class="panel" cx="220" cy="210" r="110" opacity="0.9"/>
+
+  <!-- Cat + yarns -->
+  <g id="scene" clip-path="url(#circleClip)">
+
+    <!-- Cat -->
+    <g id="cat">
+      <!-- Tail -->
+      <path d="M280 250 q60 25 30 65" fill="none" stroke="var(--cat)" stroke-width="20" stroke-linecap="round"/>
+      <!-- Body -->
+      <ellipse cx="220" cy="250" rx="55" ry="70" fill="var(--cat)"/>
+      <!-- Head -->
+      <circle cx="220" cy="175" r="45" fill="var(--cat)"/>
+      <!-- Ears -->
+      <path d="M198 150 l-10 -18 l20 8 z" fill="var(--cat)"/>
+      <path d="M242 150 l10 -18 l-20 8 z" fill="var(--cat)"/>
+      <!-- Inner ears -->
+      <polygon points="198,150 188,132 208,140" fill="var(--ear-inner)"/>
+      <polygon points="242,150 252,132 232,140" fill="var(--ear-inner)"/>
+
+      <!-- Eyes -->
+      <g class="blink">
+        <circle cx="205" cy="175" r="12" fill="#fff"/>
+        <circle cx="205" cy="175" r="6" class="pupil"/>
+        <circle cx="235" cy="175" r="12" fill="#fff"/>
+        <circle cx="235" cy="175" r="6" class="pupil"/>
+      </g>
+
+      <!-- Nose -->
+      <polygon points="217,185 223,185 220,190" fill="var(--nose)"/>
+
+      <!-- Mouth -->
+      <path d="M220 190 q-6 8 -12 0" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <path d="M220 190 q6 8 12 0" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+      <!-- Whiskers -->
+      <path d="M185 180 h-20" stroke="#555" stroke-width="2"/>
+      <path d="M185 190 h-20" stroke="#555" stroke-width="2"/>
+      <path d="M255 180 h20" stroke="#555" stroke-width="2"/>
+      <path d="M255 190 h20" stroke="#555" stroke-width="2"/>
+
+      <!-- Cheeks -->
+      <circle cx="190" cy="185" r="6" fill="var(--cheek)" opacity="0.8"/>
+      <circle cx="250" cy="185" r="6" fill="var(--cheek)" opacity="0.8"/>
+
+      <!-- Paws -->
+      <g id="leftPaw">
+        <circle cx="195" cy="238" r="14" fill="var(--cat-paw)"/>
+      </g>
+      <g id="rightPaw">
+        <circle cx="245" cy="238" r="14" fill="var(--cat-paw)"/>
+      </g>
+
+      <!-- Legs -->
+      <circle cx="200" cy="310" r="14" fill="var(--cat-paw)"/>
+      <circle cx="240" cy="310" r="14" fill="var(--cat-paw)"/>
+    </g>
+
+    <!-- Yarn: red -->
+    <g class="spin fast" transform="translate(300 135)">
+      <circle r="18" fill="var(--yarn-red)"/>
+    </g>
+
+    <!-- Yarn: blue -->
+    <g class="spin" transform="translate(300 275)">
+      <circle r="22" fill="var(--yarn-blue)"/>
+    </g>
+
+    <!-- Yarn: mint -->
+    <g class="spin" transform="translate(150 150)">
+      <circle r="18" fill="#4bd6c6"/>
+    </g>
+
+    <!-- Yellow ball moving between paws -->
+    <g id="yellowBall">
+      <circle r="10" fill="var(--yarn-yellow)" stroke="#d49e2b" stroke-width="1">
+        <animateMotion dur="3s" repeatCount="indefinite"
+                       keyTimes="0;0.5;1"
+                       keyPoints="0;1;0"
+                       keySplines="0.4 0 0.6 1;0.4 0 0.6 1"
+                       calcMode="spline">
+          <mpath xlink:href="#passPath"/>
+        </animateMotion>
+      </circle>
+    </g>
+  </g>
+</svg>
